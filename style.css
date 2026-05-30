@@ -1,0 +1,176 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap');
+
+/* Main App Container with Animated Gradient Background */
+.stApp {
+    background: linear-gradient(-45deg, #0f172a, #1e1b4b, #312e81, #0f172a);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    color: #f8fafc;
+    font-family: 'Outfit', sans-serif !important;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Base text color */
+.stMarkdown p, .stMarkdown h1, .stMarkdown h2, .stMarkdown h3, .stMarkdown h4 {
+    color: #f8fafc !important;
+}
+
+/* Hide Streamlit Header */
+header[data-testid="stHeader"] {
+    background: transparent !important;
+}
+
+/* Glassmorphism Containers (Cards) */
+div[data-testid="stVerticalBlock"] > div > div > div {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect on cards */
+div[data-testid="stVerticalBlock"] > div > div > div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Titles and Headers */
+h1 {
+    font-size: 3rem !important;
+    font-weight: 700 !important;
+    background: -webkit-linear-gradient(45deg, #60a5fa, #c084fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+    margin-bottom: 2rem !important;
+    animation: fadeInDown 1s ease-out;
+}
+
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Text area styling */
+.stTextArea textarea {
+    background-color: rgba(15, 23, 42, 0.6) !important;
+    color: #f8fafc !important;
+    border: 1px solid rgba(192, 132, 252, 0.3) !important;
+    border-radius: 12px !important;
+    padding: 15px !important;
+    font-size: 1rem !important;
+    transition: all 0.3s ease;
+}
+
+.stTextArea textarea:focus {
+    border-color: #c084fc !important;
+    box-shadow: 0 0 15px rgba(192, 132, 252, 0.4) !important;
+}
+
+/* File Uploader */
+[data-testid="stFileUploader"] {
+    background: rgba(15, 23, 42, 0.4) !important;
+    border: 2px dashed rgba(192, 132, 252, 0.5) !important;
+    border-radius: 16px !important;
+    padding: 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+[data-testid="stFileUploader"]:hover {
+    border-color: #c084fc !important;
+    background: rgba(192, 132, 252, 0.1) !important;
+}
+
+/* Buttons */
+.stButton > button {
+    background: linear-gradient(90deg, #60a5fa, #c084fc) !important;
+    color: white !important;
+    font-weight: 600 !important;
+    border: none !important;
+    border-radius: 30px !important;
+    padding: 0.75rem 2rem !important;
+    font-size: 1.1rem !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 4px 15px rgba(192, 132, 252, 0.4) !important;
+    display: block;
+    margin: 0 auto;
+}
+
+.stButton > button:hover {
+    transform: scale(1.05) !important;
+    box-shadow: 0 6px 25px rgba(192, 132, 252, 0.6) !important;
+    filter: brightness(1.1);
+}
+
+.stButton > button:active {
+    transform: scale(0.95) !important;
+}
+
+/* Dataframe/Table */
+.stDataFrame {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+/* Custom Skill Tags */
+.skill-tag {
+    display: inline-block;
+    background: rgba(192, 132, 252, 0.2);
+    border: 1px solid rgba(192, 132, 252, 0.5);
+    color: #e879f9;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    margin: 4px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.skill-tag:hover {
+    background: rgba(192, 132, 252, 0.4);
+    transform: translateY(-2px);
+}
+
+.score-badge {
+    font-size: 2.5rem;
+    font-weight: 700;
+    background: -webkit-linear-gradient(45deg, #10b981, #3b82f6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: rgba(15, 23, 42, 0.5);
+}
+::-webkit-scrollbar-thumb {
+    background: #c084fc;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #a855f7;
+}
+
+/* Expander styling */
+.streamlit-expanderHeader {
+    background: rgba(255,255,255,0.05) !important;
+    border-radius: 8px !important;
+    color: white !important;
+}
