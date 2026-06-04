@@ -34,8 +34,5 @@ An Artificial Intelligence-powered web application that automates the resume scr
    - Upload multiple resumes in the file uploader.
    - Click "Analyze & Rank Resumes" to view the sorted results.
 
-## 👥 Contributors
-Developed as a project for the Artificial Intelligence course (SE3812).
-- UMAIMA NOREEN
-- SAWAIRA HAMID
-- ESHAL RAFIQ
+DONE BY:
+UMAIMA NOREEN
